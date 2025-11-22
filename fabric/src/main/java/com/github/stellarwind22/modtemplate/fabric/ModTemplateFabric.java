@@ -6,8 +6,6 @@ import net.fabricmc.api.ModInitializer;
 public final class ModTemplateFabric implements ModInitializer {
     @Override
     public void onInitialize() {
-
-        // Run our common setup.
         ModTemplate.init();
     }
 }
