@@ -32,3 +32,6 @@ bin/
 
 run/
 tmp/
+
+# helper scripts
+*.py
